@@ -1,0 +1,7 @@
+id,firstName,lastName,type,baseFee,performanceRating,extra1,extra2
+M103,Abashyak,Bista,Regular,55.0,82.0,,
+M104,Marjana,Swarnaly,Trainer,60.0,82.0,AliceTrainer,30.0
+M101,Tanmoy,Bhowmick,Regular,50.0,78.0,,
+M107,test,xyz,Regular,38.805,75.0,,
+M111,test,xyz,Regular,39.0,75.0,,
+M105,XYZ,zzz,Trainer,65.0,70.0,BobTrainer,25.0

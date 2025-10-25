@@ -1,0 +1,9 @@
+Date: 2025-10-25
+To: test xyz (ID: M107)
+
+Subject: Discount
+
+congrats to your new discount pack.
+
+Discount applied: 0.5%
+New monthly fee: 31.04

@@ -1,0 +1,11 @@
+id,firstName,lastName,type,baseFee,performanceRating,extra1,extra2
+M101,Tanmoy,Bhowmick,Regular,40.0,78.0,,
+M102,Rakesh,Vellanki,Regular,45.0,80.0,,
+M103,Abashyak,Bista,Regular,55.0,82.0,,
+M104,Marjana,Swarnaly,Trainer,60.0,82.0,AliceTrainer,30.0
+M105,XYZ,zzz,Trainer,65.0,70.0,BobTrainer,25.0
+M106,MemberA,Smith,Regular,40.0,59.0,,
+M107,MemberB,Jones,Regular,35.0,88.0,,
+M108,MemberC,Brown,Trainer,70.0,90.0,Cara,40.0
+M109,MemberD,Davis,Regular,30.0,50.0,,
+M110,MemberE,Wilson,Regular,48.0,67.0,,
